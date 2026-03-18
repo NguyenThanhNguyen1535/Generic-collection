@@ -1,0 +1,7 @@
+D:\Bai8\bin\Debug\Bai8.exe.config
+D:\Bai8\bin\Debug\Bai8.exe
+D:\Bai8\bin\Debug\Bai8.pdb
+D:\Bai8\obj\Debug\Bai8.csproj.AssemblyReference.cache
+D:\Bai8\obj\Debug\Bai8.csproj.CoreCompileInputs.cache
+D:\Bai8\obj\Debug\Bai8.exe
+D:\Bai8\obj\Debug\Bai8.pdb
