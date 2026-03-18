@@ -1,0 +1,7 @@
+D:\Bai10\bin\Debug\Bai10.exe.config
+D:\Bai10\bin\Debug\Bai10.exe
+D:\Bai10\bin\Debug\Bai10.pdb
+D:\Bai10\obj\Debug\Bai10.csproj.AssemblyReference.cache
+D:\Bai10\obj\Debug\Bai10.csproj.CoreCompileInputs.cache
+D:\Bai10\obj\Debug\Bai10.exe
+D:\Bai10\obj\Debug\Bai10.pdb
