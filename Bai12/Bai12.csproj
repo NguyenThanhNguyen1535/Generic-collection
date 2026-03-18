@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{5434DE86-11E2-4AE1-B2A7-F44A87E51786}</ProjectGuid>
+    <ProjectGuid>{335D66AE-39F8-4BD1-B985-DA9DEE637261}</ProjectGuid>
     <OutputType>Exe</OutputType>
     <RootNamespace>Bai12</RootNamespace>
     <AssemblyName>Bai12</AssemblyName>

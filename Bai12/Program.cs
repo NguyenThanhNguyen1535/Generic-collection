@@ -26,8 +26,23 @@ namespace Bai12
                 l.Add(sv);
 
             }
-            Console.WriteLine("Danh sách có {0} sinh viên",l.Count);
-
+            Console.WriteLine("Nhập tên sinh viên muốn tìm");
+            string ten = Console.ReadLine();
+            bool check = false;
+            foreach (Student s in l) {
+                if (s.Name.Equals(ten, StringComparison.OrdinalIgnoreCase))
+                {
+                    check = true;
+                }
+            }
+            if(check == true)
+            {
+                Console.WriteLine("Có sinh viên {0} trong danh sách", ten);
+            }
+            if (!check)
+            {
+                Console.WriteLine("Không tìm thấy sinh viên");
+            }    
         }
     }
 }
